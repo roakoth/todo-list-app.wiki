@@ -8,6 +8,8 @@
 6. Clear all completed todo tasks.
 >
 Here is the screenshot of the todo list application
+>
+![](https://github.com/roakoth/todo-list-app/blob/master/pictures/todo%20task.JPG)
 
 
 
